@@ -1,0 +1,6 @@
+{
+  "name": "WinOptima AI - Hardware Monitor & Kernel Suite",
+  "description": "Modern hardware diagnostic and tuning suite modeled after CPU-Z, GPU-Z, ThrottleStop, and MSI Afterburner with CPU/GPU throttling switches and AI diagnostics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
